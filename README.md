@@ -16,5 +16,4 @@ I work on political economics, development, gender and economic history.
 - [Women in Political Power and School Closure during COVID Times](https://www.sgarciatorres.com/papers/women-political-power/), *Economic Policy*, 2024
 - [The Effect of Interracial Peers on Political Preferences](https://www.sgarciatorres.com/papers/interracial-peers/), working paper
 - [Risky Peers and Crime](https://www.sgarciatorres.com/papers/risky-peers/)
-- [Polygyny and Child Marriage in Sub-Saharan Africa](https://www.sgarciatorres.com/papers/polygyny-child-marriage/)
 - [Buffalo Soldiers](https://www.sgarciatorres.com/papers/buffalo-soldiers/)
