@@ -5,12 +5,6 @@ I work on political economics, development, gender and economic history.
 
 [Website](https://www.sgarciatorres.com) · [CV](https://www.sgarciatorres.com/cv.pdf) · [Email](mailto:sgarciatorres@hks.harvard.edu)
 
-**Code**
-
-- [**methods-lab**](https://github.com/sgarciatorres/methods-lab): runnable demonstrations of
-  heterogeneous treatment effects from many sample splits (R) and of predicting a rare outcome
-  with missing survey answers (Python), on simulated data.
-
 **Research**
 
 - [Women in Political Power and School Closure during COVID Times](https://www.sgarciatorres.com/papers/women-political-power/), *Economic Policy*, 2024
